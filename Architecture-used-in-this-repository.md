@@ -1,0 +1,3 @@
+This project was built using the Framework I built during my bachelor's thesis. It follows the C2 Architectural style and most of the code is being generated using a class diagram specifying messages and interfaces in combination with the component diagram below. This implementation does not contain all functionality the real FIABTurntable has. All details that are unrelated to the operation have been left out.
+
+[[https://github.com/mrkrizic/FIABTurntable/blob/master/component-diagram.png]]
